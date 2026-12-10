@@ -1,0 +1,60 @@
+set,technique,observable,T_K,value,se,unit,source
+retro,DLS,Rh,278.15,32.75,0.65,A,English 2018 Biophys J Fig 2 digitised (error bars halved as SD/2 not given; SE set to half bar)
+retro,DLS,Rh,288.15,33.58,0.40,A,English 2018 Fig 2 digitised
+retro,DLS,Rh,298.15,33.90,0.30,A,English 2018 Fig 2 digitised
+retro,DLS,Rh,308.15,32.54,0.30,A,English 2018 Fig 2 digitised
+retro,DLS,Rh,318.15,29.83,0.20,A,English 2018 Fig 2 digitised
+retro,DLS,Rh,328.15,27.83,0.40,A,English 2018 Fig 2 digitised
+retro,DLS,Rh,338.15,27.40,0.30,A,English 2018 Fig 2 digitised
+retro,SV AUC,Rh,277.15,3.32,0.08,nm,Beckman Coulter application note Table 1 (95% CI/4)
+retro,SV AUC,Rh,285.15,3.31,0.12,nm,Beckman note Table 1
+retro,SV AUC,Rh,293.15,3.43,0.20,nm,Beckman note Table 1
+retro,SV AUC,Rh,301.15,3.52,0.07,nm,Beckman note Table 1
+retro,SV AUC,Rh,310.15,3.48,0.07,nm,Beckman note Table 1
+elp,SV AUC,f/f0,278.15,2.62,,ratio,Lyons 2013 Biophys J Table 3
+elp,SV AUC,f/f0,283.15,2.55,,ratio,Lyons 2013 Table 3
+elp,SV AUC,f/f0,293.15,2.49,,ratio,Lyons 2013 Table 3
+elp,SV AUC,f/f0,303.15,2.34,,ratio,Lyons 2013 Table 3
+elp,SV AUC,f/f0,308.15,2.33,,ratio,Lyons 2013 Table 3
+ctl9,SAXS,Rg DSE,278.15,27.3,1.7,A,Stenzoski 2018 Biophys J Table 1 (two-state DSE Rg)
+ctl9,SAXS,Rg DSE,280.15,25.7,1.5,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,283.15,25.0,1.5,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,285.15,25.9,1.6,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,288.15,24.3,1.4,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,293.15,23.0,0.9,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,298.15,22.8,1.0,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,303.15,21.9,0.9,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,308.15,21.9,0.8,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,313.15,22.4,1.0,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,318.15,22.5,0.9,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,323.15,21.2,1.1,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,328.15,22.6,1.2,A,Stenzoski 2018 Table 1
+ctl9,SAXS,Rg DSE,333.15,21.5,0.9,A,Stenzoski 2018 Table 1
+yfh1a,smFRET,Rg segment 16/120,274.8,3.308,0.055,nm,Aznauryan 2013 JACS Fig 3B digitised (SD of 3 measurements)
+yfh1a,smFRET,Rg segment 16/120,279.5,3.209,0.070,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,283.9,3.100,0.055,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,288.3,3.018,0.070,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,292.8,2.949,0.030,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,297.6,2.895,0.060,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,302.5,2.805,0.040,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,307.3,2.749,0.050,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,311.5,2.696,0.030,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,315.7,2.696,0.040,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,318.9,2.704,0.040,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,321.8,2.687,0.030,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,324.5,2.710,0.035,nm,Aznauryan 2013 Fig 3B digitised
+yfh1a,smFRET,Rg segment 16/120,331.5,2.738,0.035,nm,Aznauryan 2013 Fig 3B digitised
+yfh1b,smFRET,Rg segment 47/120,274.5,2.511,,nm,Aznauryan 2013 SI Fig S5C digitised (no error bars shown)
+yfh1b,smFRET,Rg segment 47/120,279.2,2.461,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,283.8,2.347,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,288.1,2.279,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,292.8,2.213,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,297.6,2.163,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,302.4,2.097,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,306.9,2.060,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,311.4,2.021,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,315.6,2.003,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,318.8,1.987,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,321.6,1.968,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,324.4,1.974,,nm,Aznauryan 2013 Fig S5C digitised
+yfh1b,smFRET,Rg segment 47/120,331.4,1.958,,nm,Aznauryan 2013 Fig S5C digitised

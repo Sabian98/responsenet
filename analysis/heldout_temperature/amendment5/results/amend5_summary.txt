@@ -1,0 +1,2 @@
+CALVADOS-2, 8 primary series: MAE calibrated 0.241, plain 0.347, ridge 0.244, noise floor 0.082 % per K; compaction predicted for 6 of 6 series that compact in vitro
+Mpipi-Recharged, 8 primary series: MAE calibrated 0.202, plain 0.380, ridge 0.205, noise floor 0.087 % per K; compaction predicted for 6 of 6 series that compact in vitro

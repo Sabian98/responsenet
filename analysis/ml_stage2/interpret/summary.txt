@@ -1,0 +1,52 @@
+B. descriptor importance (drop in test R^2 when the group is permuted)
+group                         aromatic  charge  hydropathy and stickiness  length  patterning
+ff target                                                                                    
+C  TEA (gamma_tea C_tea)         0.019   0.644                      0.094   0.096       0.177
+   chain (chi)                   0.110   0.116                      0.235   0.943       0.055
+   solvation (gamma_h C_hyd)     0.048   0.806                      0.000   0.666       0.166
+   total                         0.008   1.094                      0.001   0.500       0.184
+R  TEA (gamma_tea C_tea)         0.212   0.747                      0.097   0.089       0.034
+   chain (chi)                   0.681   0.182                      0.069   0.396       0.140
+   solvation (gamma_h C_hyd)     0.417   0.453                      0.043   0.416       0.065
+   total                         0.221   0.865                      0.017   0.296       0.034
+
+A. mean attribution per residue (% per K x 1000), by residue type
+ff       C                   R             
+head   chi    hyd   tea    chi    hyd   tea
+aa                                         
+A    -0.55   4.34 -0.13  -1.99   6.74 -0.08
+C     0.76   2.94 -0.13  -2.04   7.55 -0.06
+D    -0.72 -10.81  0.07   2.24 -15.32  0.04
+E    -0.93 -10.18  0.10   2.01 -15.91  0.06
+F     4.52   3.18 -0.65  24.16 -26.78 -0.92
+G     0.67   2.69 -0.02  -1.87   6.39  0.02
+H     0.57   3.93  0.03   4.41   0.60 -0.10
+I     1.22   2.94 -0.56  -3.48  11.38 -0.30
+K    -1.55  -1.41  0.05  -3.29   2.45  0.05
+L     1.83   1.41 -0.55  -3.43  10.30 -0.30
+M     0.74   2.21 -0.34  -2.43   7.01 -0.19
+N     0.25   3.37  0.01   0.83   2.95 -0.01
+P    -0.07   3.57 -0.27  -1.66   6.19 -0.17
+Q     0.21   3.47 -0.01   1.75   1.90 -0.04
+R     1.19  -9.96  0.55   2.89 -16.38  0.48
+S     0.18   3.11  0.04  -2.20   6.82  0.07
+T    -0.09   3.75  0.00  -2.37   7.50  0.05
+V    -0.60   4.80 -0.23  -2.97   9.10 -0.13
+W     6.78   4.76 -0.30  53.23 -53.68 -0.51
+Y     5.79   0.01 -0.29  25.23 -21.31 -0.49
+
+C. decomposition classes (share of chains)
+ff            C      R
+kingdom               
+Bacteria  0.997  0.993
+Fungi     0.984  0.982
+Mammals   0.963  0.959
+Plants    0.991  0.989
+Protists  0.961  0.942
+Viruses   0.993  0.993
+
+C. predicted vs simulated class agreement, and R^2 of the two terms
+    class_agreement  R2_chain  R2_solv
+ff                                    
+C             0.992     0.823    0.891
+R             0.992     0.855    0.872

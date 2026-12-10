@@ -1,0 +1,32 @@
+Viral holdout (simulated calibrated total)
+                 model              ff target     R2  spearman
+              FCR rule      CALVADOS-2  total -0.152     0.380
+charge and length rule      CALVADOS-2  total  0.358     0.628
+     plain ResponseNet      CALVADOS-2  total -3.948    -0.410
+              FCR rule Mpipi-Recharged  total  0.065     0.515
+charge and length rule Mpipi-Recharged  total  0.356     0.649
+     plain ResponseNet Mpipi-Recharged  total -5.590    -0.450
+
+Measured series
+                subset                  model  n   MAE  sign_right_where_compacting  pearson
+            all series calibrated simulations 40 0.227                        0.969    0.137
+            all series      plain simulations 40 0.403                        0.000   -0.234
+            all series            ResponseNet 40 0.214                        0.969   -0.009
+            all series      plain ResponseNet 40 0.404                        0.000   -0.155
+            all series          boosted trees 40 0.240                        0.938   -0.124
+            all series               FCR rule 40 0.222                        1.000   -0.324
+            all series charge and length rule 40 0.158                        1.000    0.180
+excluding elastin-like calibrated simulations 30 0.198                        1.000    0.212
+excluding elastin-like      plain simulations 30 0.420                        0.000   -0.245
+excluding elastin-like            ResponseNet 30 0.189                        1.000   -0.010
+excluding elastin-like      plain ResponseNet 30 0.413                        0.000   -0.148
+excluding elastin-like          boosted trees 30 0.214                        1.000   -0.215
+excluding elastin-like               FCR rule 30 0.229                        1.000   -0.679
+excluding elastin-like charge and length rule 30 0.175                        1.000    0.174
+     elastin-like only calibrated simulations 10 0.313                        0.875   -0.470
+     elastin-like only      plain simulations 10 0.352                        0.000   -0.520
+     elastin-like only            ResponseNet 10 0.288                        0.875    0.025
+     elastin-like only      plain ResponseNet 10 0.376                        0.000   -0.622
+     elastin-like only          boosted trees 10 0.320                        0.750   -0.600
+     elastin-like only               FCR rule 10 0.203                        1.000   -0.233
+     elastin-like only charge and length rule 10 0.104                        1.000    0.871

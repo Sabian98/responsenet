@@ -1,0 +1,30 @@
+{
+ "retro_278K": {
+  "rg_calibrated_mean_nm": 3.9797422675834104,
+  "rg_plain_mean_nm": 3.5512536754417265,
+  "rg_picked_nm": [
+   3.9798266836811282
+  ]
+ },
+ "retro_338K": {
+  "rg_calibrated_mean_nm": 3.1431141008309265,
+  "rg_plain_mean_nm": 3.783684148002181,
+  "rg_picked_nm": [
+   3.141782992413581
+  ]
+ },
+ "mini4_288K": {
+  "rg_calibrated_mean_nm": 4.357351739616697,
+  "rg_plain_mean_nm": 4.3014768615333026,
+  "rg_picked_nm": [
+   4.357284898606957
+  ]
+ },
+ "mini4_313K": {
+  "rg_calibrated_mean_nm": 4.330264519532718,
+  "rg_plain_mean_nm": 4.380209061714902,
+  "rg_picked_nm": [
+   4.330571292395406
+  ]
+ }
+}

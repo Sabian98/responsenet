@@ -1,0 +1,28 @@
+  set              measurement           model  measured  measured_se  calibrated  plain  responsenet_total  stage1_gbt  min_ess  compacts_in_vitro  cal_compacts  within_floor
+retro            DLS Rh 5-65 C      CALVADOS-2    -0.443        0.082      -0.270  0.071             -0.399      -0.408    0.062               True          True         False
+retro            DLS Rh 5-65 C Mpipi-Recharged    -0.443        0.082      -0.294  0.108             -0.436      -0.429    0.001               True          True         False
+retro         SV AUC Rh 4-37 C      CALVADOS-2     0.173        0.089      -0.258  0.109             -0.399      -0.408    0.255              False          True         False
+retro         SV AUC Rh 4-37 C Mpipi-Recharged     0.173        0.089      -0.287  0.124             -0.436      -0.429    0.044              False          True         False
+  elp       SV AUC f/f0 5-35 C      CALVADOS-2    -0.403        0.039       0.091  0.128             -0.052       0.081    0.971               True         False         False
+  elp       SV AUC f/f0 5-35 C Mpipi-Recharged    -0.403        0.039      -0.001  0.007              0.010       0.009    0.961               True         False         False
+yfh1a smFRET segment Rg 1-59 C      CALVADOS-2    -0.339        0.045      -0.453  0.123             -0.340      -0.330    0.253               True          True         False
+yfh1a smFRET segment Rg 1-59 C Mpipi-Recharged    -0.339        0.045      -0.373  0.175             -0.355      -0.261    0.021               True          True          True
+yfh1a smFRET segment Rg 1-47 C      CALVADOS-2    -0.471        0.034      -0.488  0.106             -0.340      -0.330    0.305               True          True          True
+yfh1a smFRET segment Rg 1-47 C Mpipi-Recharged    -0.471        0.034      -0.360  0.206             -0.355      -0.261    0.037               True          True         False
+yfh1b smFRET segment Rg 1-59 C      CALVADOS-2    -0.462        0.033      -0.318  0.121             -0.340      -0.330    0.213               True          True         False
+yfh1b smFRET segment Rg 1-59 C Mpipi-Recharged    -0.462        0.033      -0.281  0.173             -0.355      -0.260    0.012               True          True         False
+yfh1b smFRET segment Rg 1-47 C      CALVADOS-2    -0.545        0.029      -0.297  0.160             -0.340      -0.330    0.305               True          True         False
+yfh1b smFRET segment Rg 1-47 C Mpipi-Recharged    -0.545        0.029      -0.327  0.178             -0.355      -0.260    0.012               True          True         False
+ ctl9       SAXS DSE Rg 5-60 C      CALVADOS-2    -0.319        0.076      -0.267  0.061             -0.256      -0.301    0.383               True          True          True
+ ctl9       SAXS DSE Rg 5-60 C Mpipi-Recharged    -0.319        0.076      -0.252  0.032             -0.244      -0.311    0.051               True          True         False
+mini4       PFG NMR Rh 15-40 C      CALVADOS-2    -0.351        0.029      -0.016  0.052             -0.068      -0.019    0.960               True         False         False
+mini4       PFG NMR Rh 15-40 C Mpipi-Recharged    -0.351        0.029      -0.038  0.001             -0.055      -0.025    0.837               True          True         False
+mini1       PFG NMR Rh 15-40 C      CALVADOS-2    -0.310        0.062      -0.059  0.011             -0.044      -0.026    0.965               True          True         False
+mini1       PFG NMR Rh 15-40 C Mpipi-Recharged    -0.310        0.062      -0.040  0.010             -0.049      -0.017    0.852               True          True         False
+mini3       PFG NMR Rh 15-40 C      CALVADOS-2    -0.284        0.071      -0.034  0.023             -0.038      -0.008    0.973               True          True         False
+mini3       PFG NMR Rh 15-40 C Mpipi-Recharged    -0.284        0.071      -0.034  0.009             -0.043      -0.014    0.885               True          True         False
+mod24       PFG NMR Rh 15-40 C      CALVADOS-2    -0.276        0.138       0.012  0.019             -0.026       0.004    1.000              False         False         False
+mod24       PFG NMR Rh 15-40 C Mpipi-Recharged    -0.276        0.138       0.007  0.011             -0.006      -0.032    1.000              False         False         False
+
+CALVADOS-2: compaction predicted by the calibrated model for 8 of 10 series that compact in vitro; MAE calibrated 0.233, plain 0.428, ResponseNet 0.211 % per K
+Mpipi-Recharged: compaction predicted by the calibrated model for 9 of 10 series that compact in vitro; MAE calibrated 0.228, plain 0.430, ResponseNet 0.217 % per K

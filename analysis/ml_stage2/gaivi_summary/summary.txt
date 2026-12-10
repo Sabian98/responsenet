@@ -1,0 +1,110 @@
+Key settings (R2 mean, SE over seeds)
+      setting ff target   mean   sem  count
+    core_free  C chi300  0.814 0.005      5
+    core_free  C  total  0.854 0.005      5
+    core_free  G chi300  0.879 0.010      5
+    core_free  R chi300  0.879 0.006      5
+    core_free  R  total  0.846 0.008      5
+     core_tie  C chi300  0.813 0.006      5
+     core_tie  C  total  0.851 0.011      5
+     core_tie  G chi300  0.888 0.009      5
+     core_tie  R chi300  0.874 0.003      5
+     core_tie  R  total  0.838 0.005      5
+ cv_core_free  C chi300  0.821 0.001      5
+ cv_core_free  C  total  0.883 0.003      5
+ cv_core_free  G chi300  0.828 0.004      5
+ cv_core_free  R chi300  0.850 0.002      5
+ cv_core_free  R  total  0.863 0.002      5
+  cv_core_tie  C chi300  0.827 0.001      5
+  cv_core_tie  C  total  0.887 0.002      5
+  cv_core_tie  G chi300  0.821 0.006      5
+  cv_core_tie  R chi300  0.849 0.002      5
+  cv_core_tie  R  total  0.862 0.001      5
+ cv_imp_combo  C chi300  0.823 0.006      5
+ cv_imp_combo  C  total  0.864 0.015      5
+ cv_imp_combo  G chi300  0.746 0.027      5
+ cv_imp_combo  R chi300  0.817 0.013      5
+ cv_imp_combo  R  total  0.773 0.034      5
+gg_out_strict  G chi300  0.650 0.009      5
+gg_out_strict  G  total -0.608 0.039      5
+   gg_v2_core  C chi300  0.808 0.006      5
+   gg_v2_core  C  total  0.835 0.016      5
+   gg_v2_core  G chi300  0.884 0.011      5
+   gg_v2_core  G  total  0.883 0.007      5
+   gg_v2_core  R chi300  0.878 0.005      5
+   gg_v2_core  R  total  0.833 0.002      5
+    imp_combo  C chi300  0.839 0.002      5
+    imp_combo  C  total  0.864 0.008      5
+    imp_combo  G chi300  0.852 0.013      5
+    imp_combo  R chi300  0.902 0.004      5
+    imp_combo  R  total  0.874 0.002      5
+ zeroshot_chi  C chi300  0.702 0.011      5
+ zeroshot_chi  C  total  0.852 0.005      5
+ zeroshot_chi  G chi300  0.596 0.019      5
+ zeroshot_chi  R chi300  0.391 0.048      5
+ zeroshot_chi  R  total  0.628 0.017      5
+
+Paired comparisons (A - B over seeds)
+                     comparison                   A                  B ff target   R2_A   R2_B   diff  diff_se  seeds_A_better  n
+         tie vs free, full data            core_tie          core_free  C  total  0.851  0.854 -0.003    0.014               3  5
+         tie vs free, full data            core_tie          core_free  R  total  0.838  0.846 -0.008    0.013               2  5
+  tie vs free, 0.03 of clusters      budget0.03_tie    budget0.03_free  C  total -0.139 -0.647  0.508    0.481               3  5
+  tie vs free, 0.03 of clusters      budget0.03_tie    budget0.03_free  R  total  0.378  0.306  0.072    0.086               4  5
+   tie vs free, 0.1 of clusters       budget0.1_tie     budget0.1_free  C  total  0.600  0.603 -0.004    0.046               3  5
+   tie vs free, 0.1 of clusters       budget0.1_tie     budget0.1_free  R  total  0.632  0.588  0.044    0.036               3  5
+   tie vs free, 0.3 of clusters       budget0.3_tie     budget0.3_free  C  total  0.771  0.716  0.055    0.024               5  5
+   tie vs free, 0.3 of clusters       budget0.3_tie     budget0.3_free  R  total  0.788  0.802 -0.013    0.004               1  5
+  tie vs free, 0.03 of clusters      budget0.03_tie    budget0.03_free  G chi288  0.315  0.173  0.142    0.027               5  5
+  tie vs free, 0.03 of clusters      budget0.03_tie    budget0.03_free  G chi310  0.268  0.176  0.092    0.038               4  5
+   tie vs free, 0.1 of clusters       budget0.1_tie     budget0.1_free  G chi288  0.741  0.650  0.091    0.062               3  5
+   tie vs free, 0.1 of clusters       budget0.1_tie     budget0.1_free  G chi310  0.713  0.608  0.105    0.053               5  5
+   tie vs free, 0.3 of clusters       budget0.3_tie     budget0.3_free  G chi288  0.847  0.842  0.005    0.010               2  5
+   tie vs free, 0.3 of clusters       budget0.3_tie     budget0.3_free  G chi310  0.802  0.810 -0.008    0.016               2  5
+     tie vs free, interpolation       ht_interp_tie     ht_interp_free  C chi288  0.849  0.854 -0.005    0.003               2  5
+     tie vs free, interpolation       ht_interp_tie     ht_interp_free  C chi310  0.807  0.815 -0.008    0.006               1  5
+     tie vs free, interpolation       ht_interp_tie     ht_interp_free  G chi288  0.890  0.898 -0.007    0.009               2  5
+     tie vs free, interpolation       ht_interp_tie     ht_interp_free  G chi310  0.850  0.870 -0.020    0.014               1  5
+     tie vs free, extrapolation       ht_extrap_tie     ht_extrap_free  C chi278  0.840  0.806  0.034    0.006               5  5
+     tie vs free, extrapolation       ht_extrap_tie     ht_extrap_free  C chi320  0.795  0.769  0.026    0.007               5  5
+     tie vs free, extrapolation       ht_extrap_tie     ht_extrap_free  G chi278  0.915  0.913  0.002    0.004               3  5
+     tie vs free, extrapolation       ht_extrap_tie     ht_extrap_free  G chi320  0.844  0.818  0.026    0.010               4  5
+joint vs solo, Recharged at 0.1 transfer_R0.1_joint transfer_R0.1_solo  R  total  0.745  0.527  0.218    0.025               5  5
+joint vs solo, Recharged at 0.1 transfer_R0.1_joint transfer_R0.1_solo  R chi300  0.822  0.682  0.140    0.031               5  5
+joint vs solo, Recharged at 0.1 transfer_R0.1_joint transfer_R0.1_solo  R    hyd  0.791  0.618  0.173    0.021               5  5
+joint vs solo, Recharged at 0.2 transfer_R0.2_joint transfer_R0.2_solo  R  total  0.745  0.721  0.024    0.018               3  5
+joint vs solo, Recharged at 0.2 transfer_R0.2_joint transfer_R0.2_solo  R chi300  0.833  0.805  0.028    0.013               5  5
+joint vs solo, Recharged at 0.2 transfer_R0.2_joint transfer_R0.2_solo  R    hyd  0.785  0.773  0.012    0.017               2  5
+               imp_desc vs core            imp_desc           core_tie  C  total  0.856  0.851  0.005    0.015               2  5
+               imp_desc vs core            imp_desc           core_tie  C    hyd  0.871  0.862  0.009    0.011               2  5
+               imp_desc vs core            imp_desc           core_tie  C chi300  0.838  0.813  0.025    0.007               5  5
+               imp_desc vs core            imp_desc           core_tie  R  total  0.843  0.838  0.005    0.010               4  5
+               imp_desc vs core            imp_desc           core_tie  R    hyd  0.863  0.853  0.010    0.008               4  5
+               imp_desc vs core            imp_desc           core_tie  R chi300  0.880  0.874  0.006    0.006               3  5
+                imp_aux vs core             imp_aux           core_tie  C  total  0.864  0.851  0.013    0.008               4  5
+                imp_aux vs core             imp_aux           core_tie  C    hyd  0.876  0.862  0.014    0.005               4  5
+                imp_aux vs core             imp_aux           core_tie  C chi300  0.826  0.813  0.013    0.005               5  5
+                imp_aux vs core             imp_aux           core_tie  R  total  0.844  0.838  0.006    0.010               3  5
+                imp_aux vs core             imp_aux           core_tie  R    hyd  0.860  0.853  0.007    0.005               4  5
+                imp_aux vs core             imp_aux           core_tie  R chi300  0.885  0.874  0.011    0.005               4  5
+              imp_attn2 vs core           imp_attn2           core_tie  C  total  0.872  0.851  0.022    0.012               3  5
+              imp_attn2 vs core           imp_attn2           core_tie  C    hyd  0.883  0.862  0.021    0.008               5  5
+              imp_attn2 vs core           imp_attn2           core_tie  C chi300  0.826  0.813  0.013    0.004               5  5
+              imp_attn2 vs core           imp_attn2           core_tie  R  total  0.859  0.838  0.021    0.005               5  5
+              imp_attn2 vs core           imp_attn2           core_tie  R    hyd  0.873  0.853  0.019    0.006               5  5
+              imp_attn2 vs core           imp_attn2           core_tie  R chi300  0.880  0.874  0.006    0.007               3  5
+                imp_rev vs core             imp_rev           core_tie  C  total  0.863  0.851  0.012    0.010               4  5
+                imp_rev vs core             imp_rev           core_tie  C    hyd  0.871  0.862  0.009    0.007               4  5
+                imp_rev vs core             imp_rev           core_tie  C chi300  0.819  0.813  0.006    0.005               4  5
+                imp_rev vs core             imp_rev           core_tie  R  total  0.845  0.838  0.007    0.009               3  5
+                imp_rev vs core             imp_rev           core_tie  R    hyd  0.859  0.853  0.005    0.012               3  5
+                imp_rev vs core             imp_rev           core_tie  R chi300  0.880  0.874  0.006    0.012               3  5
+              imp_combo vs core           imp_combo           core_tie  C  total  0.864  0.851  0.013    0.006               4  5
+              imp_combo vs core           imp_combo           core_tie  C    hyd  0.878  0.862  0.015    0.004               4  5
+              imp_combo vs core           imp_combo           core_tie  C chi300  0.839  0.813  0.026    0.007               5  5
+              imp_combo vs core           imp_combo           core_tie  R  total  0.874  0.838  0.036    0.007               5  5
+              imp_combo vs core           imp_combo           core_tie  R    hyd  0.897  0.853  0.044    0.004               5  5
+              imp_combo vs core           imp_combo           core_tie  R chi300  0.902  0.874  0.028    0.005               5  5
+     combo vs core, homology CV        cv_imp_combo        cv_core_tie  C  total  0.864  0.887 -0.022    0.014               1  5
+     combo vs core, homology CV        cv_imp_combo        cv_core_tie  R  total  0.773  0.862 -0.089    0.033               0  5
+       tie vs free, homology CV         cv_core_tie       cv_core_free  C  total  0.887  0.883  0.004    0.003               4  5
+       tie vs free, homology CV         cv_core_tie       cv_core_free  R  total  0.862  0.863 -0.001    0.003               2  5
