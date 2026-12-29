@@ -5,7 +5,8 @@ fig_ismb.py — figures for the ISMB/ECCB 2027 paper (Bioinformatics two-column 
   Fig. 2  Comparison with measured temperature series of held-out proteins: measured slope against the ``calibrated''
           and ``plain'' simulations, ResponseNet and the plain-label ResponseNet, split by readout
   Fig. 3  Accuracy and data-scarce regimes: predicted against simulated response (held-out kingdom); R^2 of all models
-          with noise ceilings; transfer to a scarce force field; temperature extrapolation and few-shot calibration
+          for each model; transfer to a scarce force field; temperature extrapolation and few-shot calibration
+  Fig. terms  Held-out accuracy (R^2) of each physical term and of their sum, both force fields (single column)
   Fig. 4  Interpretation: attribution per residue type; fixed-solvent against solvation term per chain
 Colours are the project's original hex codes; figfont recolours them to the state-light palette at save time.
     python fig_ismb.py [fig1 fig2 fig3 fig4]
@@ -187,16 +188,6 @@ def fig1():
         if r == 0 and c == 0:
             letter(axr, 'b', dx=-0.3, dy=1.24)
             axr.text(-0.12, 1.26, 'Typical conformers', transform=axr.transAxes, fontsize=7.5, va='bottom')
-            # temperature gradient bar over the two columns
-            gax = axr.inset_axes([0.1, 1.04, 1.8, 0.07])
-            gax.imshow(np.linspace(0, 1, 256)[None, :], aspect='auto',
-                       cmap=LinearSegmentedColormap.from_list('t', ['#3E6FA4', '#F2F2F2', '#CA534F']))
-            gax.set_xticks([])
-            gax.set_yticks([])
-            for sp in gax.spines.values():
-                sp.set_visible(False)
-            gax.text(-0.02, 0.5, 'Cold', transform=gax.transAxes, ha='right', va='center', fontsize=5.4, color='#3E6FA4')
-            gax.text(1.02, 0.5, 'Hot', transform=gax.transAxes, ha='left', va='center', fontsize=5.4, color='#CA534F')
     from matplotlib.lines import Line2D
     keyh = [Line2D([], [], marker='o', ls='', ms=3.6, mfc=col, mec=DARK, mew=0.3, label=lab)
             for lab, col in (('Acidic', '#CA534F'), ('Basic', '#3E6FA4'), ('Aromatic', '#E3A35B'), ('Other', '#8E97A4'))]
@@ -320,33 +311,31 @@ def fig3():
     # b: R2 by model
     ax = fig.add_subplot(gs[0, 1:])
     letter(ax, 'b', dx=-0.07)
-    models = ['ResponseNet', 'Boosted trees', 'Quadratic ridge', 'IDP-ESM2-150M', 'Charge and length rule']
+    models = ['ResponseNet', 'Boosted trees', 'IDP-ESM2-150M', 'ESM-2 650M', 'Charge and length rule']
     vals = {}
     for ff, lab in (('C', 'CALVADOS-2'), ('R', 'Mpipi-Recharged')):
         vals[('ResponseNet', ff, 'cv')] = sv('cv_core_tie', ff)[0]
         vals[('ResponseNet', ff, 'viral')] = sv('core_tie', ff)[0]
-        for lname, mname in (('gbt', 'Boosted trees'), ('ridge', 'Quadratic ridge')):
+        for lname, mname in (('gbt', 'Boosted trees'),):
             q = s1[(s1.model == lab) & (s1.learner == lname) & (s1.target == 'total')]
             vals[(mname, ff, 'cv')] = q[q.route == 'direct'].R2.iloc[0]
             vals[(mname, ff, 'viral')] = q[q.route == 'direct, viral holdout'].R2.iloc[0]
-        e = esm[(esm.embedding == 'IDP-ESM2-150M') & (esm.ff == ff) & (esm.learner == 'gbt') & (esm.route == 'direct')]
-        vals[('IDP-ESM2-150M', ff, 'cv')] = e[e.split == 'homology CV'].R2_total.iloc[0]
-        vals[('IDP-ESM2-150M', ff, 'viral')] = e[e.split == 'viral holdout'].R2_total.iloc[0]
+        for mname, emb in (('IDP-ESM2-150M', 'IDP-ESM2-150M'), ('ESM-2 650M', 'ESM2-650M')):
+            e = esm[(esm.embedding == emb) & (esm.ff == ff) & (esm.learner == 'gbt') & (esm.route == 'direct')]
+            vals[(mname, ff, 'cv')] = e[e.split == 'homology CV'].R2_total.iloc[0]
+            vals[(mname, ff, 'viral')] = e[e.split == 'viral holdout'].R2_total.iloc[0]
         vals[('Charge and length rule', ff, 'viral')] = bh[(bh.model == 'charge and length rule') & (bh.ff == lab)].R2.iloc[0]
-    ceil = {('C', 'cv'): 0.964, ('C', 'viral'): 0.940, ('R', 'cv'): 0.942, ('R', 'viral'): 0.901}
     groups = [('C', 'cv'), ('C', 'viral'), ('R', 'cv'), ('R', 'viral')]
     gname = ['CALVADOS-2\nhomology CV', 'CALVADOS-2\nviral holdout', 'Mpipi-Recharged\nhomology CV', 'Mpipi-Recharged\nviral holdout']
-    cols = [CAL, GREY2, '#C8C2B4', '#C9A86A', '#E2DCCF']
+    cols = [CAL, GREY2, '#C9A86A', '#9C7B4E', '#E2DCCF']
     bw = 0.16
     for gi, (ff, sp) in enumerate(groups):
         for mi, m in enumerate(models):
             v = vals.get((m, ff, sp))
             if v is None:
                 continue
-            x = gi + (mi - 2) * bw
+            x = gi + (mi - (len(models) - 1) / 2) * bw
             ax.bar(x, v, width=bw * 0.9, color=cols[mi], edgecolor=DARK, lw=0.35, label=m if gi == 1 else None)
-        ax.plot([gi - 0.45, gi + 0.45], [ceil[(ff, sp)]] * 2, color=DARK, lw=0.8, ls='--',
-                label='Noise ceiling' if gi == 0 else None)
     ax.set_xticks(range(4))
     ax.set_xticklabels(gname, fontsize=6)
     ax.set_ylim(0, 1.0)
@@ -422,6 +411,29 @@ def fig3():
     save(fig, 'fig3')
 
 
+# ------------------------------------------------------------------ Fig. terms
+def fig_terms():
+    """Held-out accuracy of each physical term and of their sum (five-seed mean, Viruses held out of training)."""
+    P = pd.concat([pd.read_csv(f'{D2}/runs_gaivi/core_tie_s{s}/preds_fold_0.csv') for s in range(5)])
+    keys = [('chi300', 'Fixed-solvent\nterm'), ('hyd', 'Charged-group\nsolvation'), ('tea', 'Transfer free-\nenergy solvation'),
+            ('total', 'Assembled\ntotal')]
+    fig, ax = plt.subplots(figsize=(3.4, 2.45))
+    bw = 0.38
+    for gi, (key, lab) in enumerate(keys):
+        for fi, ff in enumerate(('C', 'R')):
+            m = P[P.ff == ff].groupby('id').mean(numeric_only=True)
+            v = r2(m[f'{key}_true'], m[f'{key}_pred'])
+            x = gi + (fi - 0.5) * bw
+            ax.bar(x, v, width=bw * 0.92, color=FF_COL[ff], edgecolor=DARK, lw=0.35, label=FF_NAME[ff] if gi == 0 else None)
+            ax.text(x, v + 0.015, f'{v:.2f}', ha='center', va='bottom', fontsize=5.6)
+    ax.set_xticks(range(len(keys)))
+    ax.set_xticklabels([k[1] for k in keys], fontsize=5.8)
+    ax.set_ylim(0, 1.1)
+    ax.set_ylabel('R² on held-out Viruses')
+    ax.legend(loc='lower center', bbox_to_anchor=(0.5, 1.0), ncol=2, handlelength=1.2, columnspacing=1.2, fontsize=6)
+    save(fig, 'fig_terms')
+
+
 # ------------------------------------------------------------------ Fig. 4
 def fig4():
     R = pd.read_csv(f'{D2}/interpret/residue_attr.csv')
@@ -493,6 +505,6 @@ def fig4():
 
 
 if __name__ == '__main__':
-    todo = sys.argv[1:] or ['fig1', 'fig2', 'fig3', 'fig4']
+    todo = sys.argv[1:] or ['fig1', 'fig2', 'fig3', 'fig_terms', 'fig4']
     for f in todo:
         globals()[f]()

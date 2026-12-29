@@ -1,0 +1,5 @@
+model,ff,target,R2
+"Chao et al. method, BAAI + T on plain sizes",CALVADOS-2,total,-3.9165008125679455
+"Chao et al. method, BAAI + T on plain sizes",CALVADOS-2,plain chi300,0.5422527513041607
+"Chao et al. features, calibrated total",CALVADOS-2,total,0.7945038199167784
+"Chao et al. features, calibrated total",Mpipi-Recharged,total,0.7442216163901367

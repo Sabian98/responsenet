@@ -1,0 +1,21 @@
+Viral holdout
+                                      model              ff       target     R2
+Chao et al. method, BAAI + T on plain sizes      CALVADOS-2        total -3.917
+Chao et al. method, BAAI + T on plain sizes      CALVADOS-2 plain chi300  0.542
+     Chao et al. features, calibrated total      CALVADOS-2        total  0.795
+     Chao et al. features, calibrated total Mpipi-Recharged        total  0.744
+
+Measured series
+         subset                                   model  n   MAE  sign_right_where_compacting
+CALVADOS-2 rows                             ResponseNet 20 0.205                        1.000
+CALVADOS-2 rows                       plain ResponseNet 20 0.411                        0.000
+CALVADOS-2 rows                  calibrated simulations 20 0.236                        0.938
+CALVADOS-2 rows                       plain simulations 20 0.396                        0.000
+CALVADOS-2 rows        Chao et al. method (plain sizes) 20 0.410                        0.000
+CALVADOS-2 rows Chao et al. features (calibrated total) 20 0.433                        0.750
+       all rows                             ResponseNet 40 0.214                        0.969
+       all rows                       plain ResponseNet 40 0.404                        0.000
+       all rows                  calibrated simulations 40 0.227                        0.969
+       all rows                       plain simulations 40 0.403                        0.000
+       all rows        Chao et al. method (plain sizes) 20 0.410                        0.000
+       all rows Chao et al. features (calibrated total) 40 0.394                        0.812

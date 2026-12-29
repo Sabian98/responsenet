@@ -1,6 +1,6 @@
 """
 esm_baseline.py — protein language model baseline for the ISMB paper: frozen embeddings of IDP-ESM2-150M (InstaDeep,
-ESM-2 further pretrained on disordered regions) and ESM-2 8M (facebook/esm2_t6_8M_UR50D), both from the local Hugging Face
+ESM-2 further pretrained on disordered regions), ESM-2 8M (facebook/esm2_t6_8M_UR50D) and ESM-2 650M (facebook/esm2_t33_650M_UR50D), all from the local Hugging Face
 cache, mean-pooled over residues (sliding windows of 1,022 residues with stride 511 for longer chains), with the stage 1
 heads (ridge on standardised embeddings and gradient-boosted trees), per component (chi, gamma_h C_hyd, gamma_tea C_tea)
 and assembled, or on the total directly. Scored on the 30 percent identity homology folds (5-fold GroupKFold) and on the
@@ -20,7 +20,8 @@ BM = os.environ['BENDER_MT_ROOT']
 DATA = f'{BM}/analysis/ml_stage2'
 OUT = f'{DATA}/esm'
 PARAMS = f'{BM}/analysis/heldout_temperature/capped_forcing/capped_model_params.csv'
-MODELS = {'IDP-ESM2-150M': 'InstaDeepAI/IDP-ESM2-150M', 'ESM2-8M': 'facebook/esm2_t6_8M_UR50D'}
+MODELS = {'IDP-ESM2-150M': 'InstaDeepAI/IDP-ESM2-150M', 'ESM2-8M': 'facebook/esm2_t6_8M_UR50D',
+          'ESM2-650M': 'facebook/esm2_t33_650M_UR50D'}
 WIN, STRIDE = 1022, 511
 
 
