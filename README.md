@@ -1,6 +1,6 @@
 # ResponseNet
 
-Code, trained models and data for the paper "Predicting and Explaining How Disordered Proteins Respond to Temperature with a Physics-Structured Sequence Model" (Taseef Rahman, ISMB/ECCB 2027 submission).
+Code, trained models and data for the paper "Predicting and Explaining How Disordered Proteins Respond to Temperature with a Physics-Structured Sequence Model" (Taseef Rahman).
 
 ResponseNet predicts how the size of an intrinsically disordered protein changes with temperature from its sequence alone. It outputs a temperature curve of chain size, whose slope is the fixed-solvent susceptibility, together with two solvation terms, so that every prediction splits into physically defined contributions that sum to the temperature response.
 
