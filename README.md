@@ -14,13 +14,13 @@ Data and models keep the folder layout of the project, so setting `BENDER_MT_ROO
 | `code/` | Descriptor baselines (`ml_stage1.py`), scoring against the measured series (`amend5_evaluate.py`, `amend5s_evaluate.py`, `amend5s_score.py`) and the figure font helper |
 | `analysis/ml_stage2/` | Training labels (`labels.csv`, `labels_v2.csv` with Mpipi-GG), auxiliary targets, sequence descriptors, MMseqs2 clusters at 30% identity, summaries of every training setting, benchmark tables, attributions and the construct predictions |
 | `analysis/ml_stage2/runs_gaivi/core_tie_s0` to `s4` | The five ResponseNet models trained without regions from Viruses, used for the held-out kingdom results |
-| `analysis/ml_stage2/runs/main_viral_s0` to `s2` | The three models whose predictions for the measured constructs were recorded before any measured value was read (`construct_predictions.csv`, with its SHA-256 checksum) |
+| `analysis/ml_stage2/runs/main_viral_s0` to `s2` | The three models used for the predictions of the measured constructs (`construct_predictions.csv`) |
 | `analysis/heldout_temperature/` | The list of measured temperature series from the literature census (`amendment5/series_list.csv`), the digitized measured values, the simulated slopes and the scores |
 | `tools/build_release.py` | Rebuilds this release from the project folder |
 
 ## The measured series
 
-The comparison with experiment uses every series in `analysis/heldout_temperature/amendment5/series_list.csv` that has a measured temperature series and is independent of the calibration. This list came from a census of 107 temperature series in 26 papers. It was fixed before any series was digitized or simulated, and it kept the elastin-like chains that were expected to fail. Eighteen of its 24 primary and secondary series enter the paper, because four p53 variants were measured at a single temperature, one prothymosin α series shares its protein and labels with a calibration construct, and one elastin-like series reflects self-association rather than a single chain. Measured values were read from tables or digitized from figures of the cited papers, and each row of `measured_series.csv` names its source.
+The comparison with experiment uses every series in `analysis/heldout_temperature/amendment5/series_list.csv` that has a measured temperature series and is independent of the calibration. This list came from a census of 107 temperature series in 26 papers. It includes elastin-like chains that carry almost no charge, for which the charge-based solvation terms should contribute little. Eighteen of its 24 primary and secondary series enter the paper, because four p53 variants were measured at a single temperature, one prothymosin α series shares its protein and labels with a calibration construct, and one elastin-like series reflects self-association rather than a single chain. Measured values were read from tables or digitized from figures of the cited papers, and each row of `measured_series.csv` names its source.
 
 ## Running
 
